@@ -51,6 +51,7 @@
   },
   "prettier": "@headlamp-k8s/eslint-config/prettier-config",
   "overrides": {
-    "typescript": "7.0.2"
+    "typescript": "7.0.2",
+    "dompurify": "3.5.0"
   }
 }
